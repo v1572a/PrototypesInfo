@@ -1,0 +1,9 @@
+EMAIL_USER=user1@gmail.com
+EMAIL_PASS=abcd efgh ijkl mnop
+EMAIL_TO=user2@gmail.com
+LOG_ROTATE_MINUTES=5
+
+
+# NOTE: 
+# Email password contains spaces and that 16 digit app password is generated from Google account
+# before using this file change file name from "dotenv" to ".env"
